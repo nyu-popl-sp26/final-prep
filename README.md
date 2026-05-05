@@ -72,7 +72,7 @@ The final exam will contain fewer questions, and will include a multiple choice 
    scala> countSat((x: Int) => x < 0)(List(-1, -2, 3, -5, 6))
    res0: Int = 3
    
-   scala> countSat((x: Int) => x <= 0)(List(-1, -2, 3, -5, 6))
+   scala> countSat((x: Int) => x >= 0)(List(-1, -2, 3, -5, 6))
    res1: Int = 2
    ```
    
@@ -664,7 +664,7 @@ def fibMemo(m: Cache, n: Int): (Cache, Int) =
 ```
 
 1. Complete the following variant of this implementation that uses a
-   state monad to hide the threading of the memoization cache:
+   state monad to hide the threading of the memoization cache: (**Optional**)
 
    ```scala
    def fib(n: Int) = fibMemo(n)(Map.empty)._2
