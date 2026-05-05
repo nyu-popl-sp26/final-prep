@@ -458,7 +458,7 @@ If yes, evaluate the program and provide a brief explanation.
       </p>
       </details>
 
-1. Compute the smallest common supertypes (joins) and greatest common subtypes (meets) of the following pairs of types `(t1, t2)`. 
+1. Compute the smallest common supertypes (joins) and greatest common subtypes (meets) of the following pairs of types `(t1, t2)`. (**Optional**)
 
    a. `t1 = {let f: Bool}`
       `t2 = {const g: Bool}`
